@@ -1,6 +1,6 @@
 ---
 name: store-listing
-description: Write your App Store and Google Play listing: title, subtitle or short description, keywords, full description, screenshot text and what's new, each checked against the store limit. Use when the user says "write my store listing", "App Store description", "Play Store listing", "ASO", "app subtitle", or "keyword field".
+description: Write your App Store and Google Play listing, with title, subtitle or short description, keywords, full description, screenshot text and what's new, each checked against the store limit. Use when the user says "write my store listing", "App Store description", "Play Store listing", "ASO", "app subtitle", or "keyword field".
 ---
 
 # Store listing
